@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Tienda de Anita — Purifil, Flex Center y Finca Raíz en Bogotá</title>
+<link rel="stylesheet" href="./vendor/google-fonts/fonts.css">
+<link rel="stylesheet" href="./styles.css">
+<script src="./vendor/open-from-disk.js" data-key="cfae94c6-8e11-4b03-87a4-806b2e4f00b6" data-page="Main.dc.html" onerror="if(location.protocol==='file:')document.addEventListener('DOMContentLoaded',function(){document.body.textContent='This page needs the files beside it. Extract the whole .zip file first, then open the page from the extracted folder.'})"></script>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@600;700&amp;display=swap">
+<link rel="stylesheet" href="./styles.css">
+</helmet>
+
+<div style="--accent: {{accent}};">
+
+  <!-- Barra superior -->
+  <div class="navbar-wrapper">
+    <header class="navbar">
+      <div class="brand-logo">La Tienda de Anita</div>
+      <nav class="nav-links">
+        <a href="#finca-raiz">Finca raíz</a>
+        <a href="#filtros">Purifil (Filtros)</a>
+        <a href="#flex-center">Flex Center</a>
+        <a href="#contacto" class="nav-btn">Contacto</a>
+      </nav>
+    </header>
+  </div>
+
+  <!-- Portada -->
+  <section class="container hero-section">
+    <div class="split-layout">
+      <div class="col-text">
+        <span class="badge-pill">Atención directa en Bogotá</span>
+        <h1 class="hero-title">Purifil (purificadores de agua), colchones Flex Center y finca raíz.</h1>
+        <p class="hero-subtitle">Productos de alta calidad para tu hogar y excelentes oportunidades en finca raíz en Bogotá. Escríbeme, revisamos las opciones disponibles y coordinamos.</p>
+        <div class="btn-group">
+          <a href="https://wa.me/573153554473?text=Hola%20Anita,%20quisiera%20informaci%C3%B3n%20sobre%20tus%20productos%20en%20Bogot%C3%A1" target="_blank" class="btn btn-accent">Escribir por WhatsApp</a>
+          <a href="#finca-raiz" class="btn btn-outline">Ver productos y opciones</a>
+        </div>
+      </div>
+      <div class="col-media">
+        <img src="./images/portada.png" alt="La Tienda de Anita en Bogotá" class="img-card" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="img-placeholder placeholder-portada">Guarda tu foto principal como <b>images/portada.png</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto rápido -->
+  <section id="contacto" class="contact-section">
+    <div class="container contact-grid">
+      <div class="contact-lead">
+        <h2 class="section-title">Escríbeme hoy</h2>
+        <p>Atención directa en Bogotá. Cuéntame qué producto o propiedad te interesa y te envío toda la información.</p>
+        <div class="btn-group">
+          <a href="https://wa.me/573153554473" target="_blank" class="btn btn-light">Iniciar chat en WhatsApp</a>
+        </div>
+      </div>
+      <div class="contact-details">
+        <div>
+          <div class="contact-label">WhatsApp</div>
+          315 355 4473
+        </div>
+        <div>
+          <div class="contact-label">Correo</div>
+          anapabon1972@gmail.com
+        </div>
+        <div>
+          <div class="contact-label">Zona de atención</div>
+          Bogotá, D.C.
+        </div>
+        <div>
+          <div class="contact-label">Horario</div>
+          Lunes a viernes, 9:00 AM - 6:00 PM
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Finca Raíz -->
+  <section id="finca-raiz" class="bg-finca">
+    <div class="container split-layout">
+      <div class="col-media">
+        <img src="./images/finca-raiz.png" alt="Propiedades y lotes en venta en Bogotá" class="img-card" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="img-placeholder placeholder-finca">Guarda tu foto como <b>images/finca-raiz.png</b></div>
+      </div>
+      <div class="col-text">
+        <span class="section-kicker text-finca">Propiedades y lotes</span>
+        <h2 class="section-title text-finca">Finca raíz en Bogotá</h2>
+        <p class="section-desc">Apartamentos, casas, lotes y fincas con excelente ubicación y espacios diseñados para vivir o invertir.</p>
+        <ul class="feature-list">
+          <li><strong>Variedad de inmuebles:</strong> apartamentos modernos, casas amplias, lotes urbanos y fincas campestres.</li>
+          <li><strong>Excelentes ubicaciones:</strong> propiedades en zonas residenciales y de alta valorización en Bogotá y sus alrededores.</li>
+          <li><strong>Diferentes metrajes y precios:</strong> opciones que se adaptan a lo que buscas para tu hogar o inversión.</li>
+          <li><strong>Espacios listos para estrenar o habitar:</strong> inmuebles con buenos acabados, iluminación natural y servicios disponibles.</li>
+        </ul>
+        <div class="btn-group">
+          <a href="https://wa.me/573153554473?text=Hola%20Anita,%20me%20interesa%20ver%20las%20opciones%20de%20Finca%20Ra%C3%ADz%20en%20Bogot%C3%A1" target="_blank" class="btn btn-finca">Ver propiedades disponibles</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Purifil / Filtros de agua -->
+  <section id="filtros" class="bg-filtros">
+    <div class="container split-layout">
+      <div class="col-text">
+        <span class="section-kicker text-filtros">Agua pura y saludable</span>
+        <h2 class="section-title text-filtros">Purifil — Purificadores de agua</h2>
+        <p class="section-desc">Equipos purificadores de agua de alta calidad y tecnología avanzada para tener agua cristalina, pura y segura en tu hogar o negocio.</p>
+        <ul class="feature-list">
+          <li><strong>Filtración de alto rendimiento:</strong> elimina impurezas, sedimentos, cloro y malos olores, mejorando el sabor del agua.</li>
+          <li><strong>Equipos originales y duraderos:</strong> fabricados con materiales resistentes y de larga vida útil.</li>
+          <li><strong>Modelos versátiles:</strong> purificadores compactos sobre mesón, bajo mesón y sistemas de mayor capacidad.</li>
+          <li><strong>Cartuchos y repuestos:</strong> filtros de recambio originales de fácil mantenimiento y alto rendimiento.</li>
+        </ul>
+        <div class="btn-group">
+          <a href="https://wa.me/573153554473?text=Hola%20Anita,%20quisiera%20cotizar%20un%20purificador%20de%20agua%20Purifil" target="_blank" class="btn btn-filtros">Cotizar purificador Purifil</a>
+        </div>
+      </div>
+      <div class="col-media">
+        <img src="./images/filtro-agua.png" alt="Purificadores de agua Purifil de alta calidad" class="img-card" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="img-placeholder placeholder-filtros">Guarda tu foto como <b>images/filtro-agua.png</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flex Center -->
+  <section id="flex-center" class="bg-flex">
+    <div class="container split-layout">
+      <div class="col-media">
+        <img src="./images/flexcenter-colchones.png" alt="Colchones Flex Center de alta calidad" class="img-card">
+      </div>
+      <div class="col-text">
+        <span class="section-kicker text-flex">Confort y descanso</span>
+        <h2 class="section-title text-flex">Colchones Flex Center</h2>
+        <p class="section-desc">Colchones de alta calidad diseñados con tecnología ergonómica y materiales premium para un descanso profundo y reparador.</p>
+        <ul class="feature-list">
+          <li><strong>Todas las medidas disponibles:</strong> sencillo, semidoble, doble, Queen y King.</li>
+          <li><strong>Confort a tu gusto:</strong> referencias ortopédicas, semiortopédicas y con pillow top acolchado.</li>
+          <li><strong>Materiales de alta resistencia:</strong> telas suaves y transpirables, espumas de alta densidad y estructura indeformable.</li>
+          <li><strong>Larga durabilidad:</strong> productos originales diseñados para mantener su firmeza y comodidad año tras año.</li>
+        </ul>
+        <div class="btn-group">
+          <a href="https://wa.me/573153554473?text=Hola%20Anita,%20quiero%20informaci%C3%B3n%20sobre%20colchones%20Flex%20Center" target="_blank" class="btn btn-flex">Ver modelos y precios</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cómo trabajamos -->
+  <section class="container">
+    <h2 class="section-title">Cómo comprar</h2>
+    <div class="steps-grid">
+      <div class="step-card step-1">
+        <div class="step-title">1. Me escribes</div>
+        <div class="step-desc">Dime qué te interesa: un purificador Purifil, un colchón Flex Center o una propiedad en finca raíz.</div>
+      </div>
+      <div class="step-card step-2">
+        <div class="step-title">2. Te muestro opciones</div>
+        <div class="step-desc">Te envío fotos, medidas, características y precios claros por WhatsApp sin compromiso.</div>
+      </div>
+      <div class="step-card step-3">
+        <div class="step-title">3. Recibes en Bogotá</div>
+        <div class="step-desc">Coordinamos la entrega de tu producto a domicilio o la visita al inmueble en el horario que te sirva.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© 2026 La Tienda de Anita — Bogotá, Colombia.</span>
+      <span>Purifil · Flex Center · Finca Raíz</span>
+    </div>
+  </footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#2E6B4F","options":["#2E6B4F","#155675","#5A3A28"]},"$preview":{"width":1360,"height":3000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { accent: this.props.accent ?? '#2E6B4F' };
+  }
+}
+</script>
+</body>
+</html>
